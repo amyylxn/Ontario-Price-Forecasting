@@ -1,0 +1,5 @@
+model,MAE,RMSE,spike_MAE
+Persistence,16.48,48.64,66.0
+Seasonal naive,19.99,52.4,72.25
+XGBoost,12.81,37.25,72.58
+Gated GRU (ens.),12.07,36.38,67.87

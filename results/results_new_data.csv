@@ -1,0 +1,9 @@
+split,model,MAE,RMSE,spike_thr,spike_share,spike_MAE
+"Old test (2024-Apr 2025, HOEP)",Persistence,16.48,48.64,63.91,0.08,66.0
+"Old test (2024-Apr 2025, HOEP)",Seasonal naive,19.99,52.4,63.91,0.08,72.25
+"Old test (2024-Apr 2025, HOEP)",XGBoost,12.81,37.25,63.91,0.08,72.58
+"Old test (2024-Apr 2025, HOEP)",Gated GRU (ens.),12.07,36.38,63.91,0.08,67.87
+"New data (Sep-Dec 2026, DA zonal price)",Persistence,11.65,16.43,90.77,0.05,22.54
+"New data (Sep-Dec 2026, DA zonal price)",Seasonal naive,13.75,18.39,90.77,0.05,25.43
+"New data (Sep-Dec 2026, DA zonal price)",XGBoost,13.15,18.12,90.77,0.05,44.52
+"New data (Sep-Dec 2026, DA zonal price)",Gated GRU (ens.),11.34,15.22,90.77,0.05,38.68
